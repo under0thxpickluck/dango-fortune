@@ -48,3 +48,19 @@ app.*.map.json
 build/*
 !build/web/
 !build/web/**
+
+# Flutter web の焼き上がりが、リポジトリの根に出たとき用（2026-11-19）
+# 配るのは build/web/。根に出たものは build/web/ と同一の重複なので入れない。
+# 先頭の / は「根だけ」の意味。web/index.html などの元ファイルには当たらない。
+/.last_build_id
+/assets/
+/canvaskit/
+/icons/
+/favicon.png
+/flutter.js
+/flutter_bootstrap.js
+/flutter_service_worker.js
+/index.html
+/main.dart.js
+/manifest.json
+/version.json
